@@ -168,7 +168,7 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 sm:py-20">
+      {/* <section className="py-16 sm:py-20">
         <Container className="max-w-4xl">
           <MotionReveal>
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
@@ -191,7 +191,147 @@ export default function HomePage() {
             </div>
           </MotionReveal>
         </Container>
-      </section>
+      </section> */}
+
+      
+<section
+  id="founder"
+  className="border-y border-border bg-surface/30 py-16 sm:py-24"
+>
+  <Container>
+    <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+
+      {/* Founder Image */}
+      <MotionReveal>
+        <div className="relative mx-auto w-full max-w-md">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] border border-border bg-surface-elevated shadow-[0_24px_60px_rgba(2,6,23,0.18)]">
+            <Image
+              src="/founder.png"
+              alt="Amandeep Kaur - Founder of Amanda Vertex Inc."
+              fill
+              priority
+              sizes="(max-width: 1024px) 100vw, 40vw"
+              className="object-cover object-center"
+            />
+          </div>
+
+          <div className="absolute -bottom-5 -right-3 rounded-xl border border-border bg-background px-6 py-4 shadow-xl sm:-right-5">
+            <p className="text-lg font-semibold text-foreground">
+              Amandeep Kaur
+            </p>
+            <p className="text-sm text-muted-foreground">
+              Founder
+            </p>
+          </div>
+        </div>
+      </MotionReveal>
+
+      {/* Founder Information */}
+      <MotionReveal delay={0.1}>
+        <div>
+          <span className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">
+            Meet Our Founder
+          </span>
+
+          <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
+            Amandeep Kaur
+          </h2>
+
+          <p className="mt-2 text-lg font-medium text-primary">
+            Founder, Amanda Vertex Inc.
+          </p>
+
+          <p className="mt-6 leading-7 text-muted-foreground">
+            With an academic background in computer applications,
+            computer science and business data analytics, Amandeep
+            Kaur brings a foundation of technical knowledge and
+            analytical thinking to Amanda Vertex Inc. Her experience
+            in data operations and technology supports a practical
+            approach to developing digital solutions that address
+            real business needs.
+          </p>
+
+          {/* Education */}
+          <div className="mt-8">
+            <h3 className="text-xl font-semibold">
+              Education & Qualifications
+            </h3>
+
+            <div className="mt-5 space-y-5 border-l-2 border-primary/30 pl-5">
+
+              <div className="relative">
+                <span className="absolute -left-[27px] top-1.5 h-3 w-3 rounded-full bg-primary" />
+                <h4 className="font-semibold">
+                  Master of Science in Computer Science
+                </h4>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Guru Nanak Dev University, Amritsar
+                </p>
+                <p className="mt-1 text-sm text-primary">
+                  May 2018
+                </p>
+              </div>
+
+              <div className="relative">
+                <span className="absolute -left-[27px] top-1.5 h-3 w-3 rounded-full bg-primary" />
+                <h4 className="font-semibold">
+                  Bachelor of Computer Applications
+                </h4>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Guru Nanak Dev University, Amritsar
+                </p>
+                <p className="mt-1 text-sm text-primary">
+                  May 2016
+                </p>
+              </div>
+
+              <div className="relative">
+                <span className="absolute -left-[27px] top-1.5 h-3 w-3 rounded-full bg-primary" />
+                <h4 className="font-semibold">
+                  Diploma in Data Analytics for Business
+                </h4>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  St. Clair College
+                </p>
+                <p className="mt-1 text-sm text-primary">
+                  August 2023
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+          {/* Professional Experience */}
+          <div className="mt-8 rounded-xl border border-border bg-surface-elevated p-5">
+            <h3 className="text-lg font-semibold">
+              Professional Experience
+            </h3>
+
+            <p className="mt-3 font-medium text-foreground">
+              Data Entry Operator
+            </p>
+
+            <p className="mt-1 text-sm text-muted-foreground">
+              RGLIT
+            </p>
+
+            <p className="mt-1 text-sm text-primary">
+              September 19, 2018 – December 22, 2020
+            </p>
+          </div>
+
+          <div className="mt-8">
+            <Button href="/about#founder" variant="secondary">
+              Learn More About Our Founder
+            </Button>
+          </div>
+        </div>
+      </MotionReveal>
+
+    </div>
+  </Container>
+</section>
+
 
       <section className="border-y border-border bg-surface/40 py-16 sm:py-20">
         <Container>
