@@ -111,7 +111,7 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      <section
+      {/* <section
         id="founder"
         className="border-y border-border bg-surface/30 py-16 sm:py-20 scroll-mt-24"
       >
@@ -131,7 +131,164 @@ export default function AboutPage() {
             </p>
           </div>
         </Container>
-      </section>
+      </section> */}
+
+      
+<section
+  id="founder"
+  className="border-y border-border bg-surface/30 py-16 sm:py-24 scroll-mt-24"
+>
+  <Container>
+    <div className="grid items-start gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
+
+      {/* Founder Portrait */}
+      <MotionReveal>
+        <div className="relative mx-auto w-full max-w-md lg:sticky lg:top-28">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-border bg-surface-elevated shadow-xl">
+            <Image
+              src="/founder.png"
+              alt="Amandeep Kaur, Founder of Amanda Vertex Inc."
+              fill
+              sizes="(max-width: 1024px) 100vw, 40vw"
+              className="object-cover object-center"
+            />
+          </div>
+
+          <div className="mt-5">
+            <h3 className="text-2xl font-semibold">
+              Amandeep Kaur
+            </h3>
+            <p className="mt-1 text-primary font-medium">
+              Founder, {company.displayName}
+            </p>
+          </div>
+        </div>
+      </MotionReveal>
+
+      {/* Founder Details */}
+      <MotionReveal delay={0.1}>
+        <div>
+          <span className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">
+            Leadership & Background
+          </span>
+
+          <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
+            Meet Amandeep Kaur
+          </h2>
+
+          <p className="mt-6 leading-7 text-muted-foreground">
+            Amandeep Kaur is the founder of Amanda Vertex Inc. With an
+            educational background spanning computer applications,
+            computer science and business data analytics, she brings
+            technical knowledge and analytical thinking to the
+            company&apos;s approach to technology and digital solutions.
+          </p>
+
+          <p className="mt-4 leading-7 text-muted-foreground">
+            Her professional experience as a Data Entry Operator at
+            RGLIT provided exposure to data handling and operational
+            processes. Combined with her academic qualifications,
+            this background supports her interest in developing
+            practical technology solutions aligned with business needs.
+          </p>
+
+          {/* Education */}
+          <div className="mt-10">
+            <h3 className="text-xl font-semibold">
+              Education & Qualifications
+            </h3>
+
+            <div className="mt-6 space-y-6">
+
+              <div className="flex gap-4">
+                <div className="mt-1 flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <span className="text-lg font-semibold">01</span>
+                </div>
+                <div>
+                  <h4 className="font-semibold">
+                    Master of Science in Computer Science
+                  </h4>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    Guru Nanak Dev University, Amritsar
+                  </p>
+                  <p className="mt-1 text-sm font-medium text-primary">
+                    Completed: May 2018
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <div className="mt-1 flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <span className="text-lg font-semibold">02</span>
+                </div>
+                <div>
+                  <h4 className="font-semibold">
+                    Bachelor of Computer Applications
+                  </h4>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    Guru Nanak Dev University, Amritsar
+                  </p>
+                  <p className="mt-1 text-sm font-medium text-primary">
+                    Completed: May 2016
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <div className="mt-1 flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <span className="text-lg font-semibold">03</span>
+                </div>
+                <div>
+                  <h4 className="font-semibold">
+                    Diploma in Data Analytics for Business
+                  </h4>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    St. Clair College
+                  </p>
+                  <p className="mt-1 text-sm font-medium text-primary">
+                    Completed: August 2023
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          {/* Work Experience */}
+          <div className="mt-10">
+            <h3 className="text-xl font-semibold">
+              Professional Experience
+            </h3>
+
+            <Card className="mt-5">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+                <div>
+                  <h4 className="font-semibold text-foreground">
+                    Data Entry Operator
+                  </h4>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    RGLIT
+                  </p>
+                </div>
+
+                <span className="text-sm font-medium text-primary">
+                  September 2018 – December 2020
+                </span>
+              </div>
+
+              <p className="mt-4 text-sm leading-6 text-muted-foreground">
+                Worked at RGLIT from September 19, 2018, to
+                December 22, 2020, in the role of Data Entry Operator.
+              </p>
+            </Card>
+          </div>
+
+        </div>
+      </MotionReveal>
+
+    </div>
+  </Container>
+</section>
 
       <section className="py-16 sm:py-20">
         <Container>
